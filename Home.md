@@ -10,3 +10,5 @@ This firmware started as the 1.028b firmware by e-licktronics.
   
 
 [[User Manual]]
+
+[[Wiki Info]]
