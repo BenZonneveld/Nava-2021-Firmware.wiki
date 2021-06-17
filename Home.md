@@ -6,4 +6,7 @@ This firmware started as the 1.028b firmware by e-licktronics.
 
 ## Topics
 
-[[Setting up the development environment]]
+[[Setting up the development environment]]  
+  
+
+[[User Manual]]
