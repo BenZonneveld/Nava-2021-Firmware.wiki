@@ -3,9 +3,12 @@
 * [[Edit|Pattern Play#Pattern edit]]
 * [[Mute Mode|Pattern Play#Mute Mode]]
 
-[[Pattern step edit|Step Edit]]  
-[[Pattern tap edit|Tap Edit]]  
-[[Using external instruments|EXT Instrument]]  
+Editing Patterns
+* [[Step edit|Step Edit]]  
+* [[Tap edit|Tap Edit]]
+* [[Using flam|Flam]]
+  
+[[How to use the external instrument in patterns|EXT Instrument]]  
 [[Track Play]]  
 [[Track Edit]]  
 [[Config Page]]  
