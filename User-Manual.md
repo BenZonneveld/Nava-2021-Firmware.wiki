@@ -5,7 +5,7 @@
 [[EXT Instrument]]  
 [[Track Play]]  
 [[Track Edit]]  
-[[Config Mode]]  
+[[Config Page]]  
 [[MIDI]]  
   
 [[Init EEProm]]  
