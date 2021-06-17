@@ -1,8 +1,8 @@
 |   |   |   |   |
 |:-:|:-:|:-:|:-:|
 | | | ![PATTERN PLAY](images/patternplay.png) |  [[Pattern Play]] Mode  |
-| ![SHIFT](images/shift.png) | + | ![PTRN PLAY](images/patternplay.png) | Pattern [[Step Edit]] |
-| ![SHIFT](images/shift.png) | + | ![<<](images/left.png) | Pattern [[Tap Edit]] |
+| ![SHIFT](images/shift.png) | + | ![PTRN PLAY](images/patternplay.png) | Pattern [[Step Nide]] |
+| ![SHIFT](images/shift.png) | + | ![<<](images/left.png) | Pattern [[Tap Mode]] |
 | | | ![TRACK PLAY](images/trackplay.png) | [[Track Play]] mode |
 | ![SHIFT](images/shift.png) | + | ![TRACK PLAY](images/trackplay.png) | [[Track Edit]] mode |
 | ![SHIFT](images/shift.png) | + | ![TRACK PLAY](images/tempo.png) | [[Config Page]] (the sequencer must be stopped) |
