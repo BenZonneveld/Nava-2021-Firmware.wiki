@@ -1,3 +1,4 @@
+[[User Manual]]
 |   |   |   |   |
 |:-:|:-:|:-:|:-:|
 | | | ![PATTERN PLAY](images/patternplay.png) | Pattern Play Mode |
