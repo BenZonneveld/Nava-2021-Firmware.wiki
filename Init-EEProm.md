@@ -3,4 +3,4 @@ All patterns will be initialized with 16 steps, 1/16 scale.
 
 |   |   |   |   |
 |:-:|:-:|:-|:--|
-| ![START](images/start.png) | + | ![STOP CONT](images/stop_cont.png) |  [[Pattern Play]] Mode  |
+| ![START](images/start.png) | + | ![STOP CONT](images/stop_cont.png) |  when power Up Nava hold Start and Stop keys to enter Bootloader mode. |
