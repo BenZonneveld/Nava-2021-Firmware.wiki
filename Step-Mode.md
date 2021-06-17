@@ -1,5 +1,5 @@
 ![](display/displayPatternEdit.png )
 
-![](display/displayShuffle.png )
-![](display/displayKeyboardMode.png )
+![](display/displayShuffle.png )  
+![](display/displayKeyboardMode.png )  
 
