@@ -1,9 +1,9 @@
 The available images are:  
-images/back.png  ![](images/back.png )
-images/bank.png  ![](images/bank.png )
-images/clear.png  ![](images/clear.png )
-images/enter.png  ![](images/enter.png )
-images/fwd.png  ![](images/fwd.png )
+images/back.png![](images/back.png )  
+images/bank.png![](images/bank.png )  
+images/clear.png![](images/clear.png )  
+images/enter.png![](images/enter.png )  
+images/fwd.png![](images/fwd.png )  
 images/guide.png  
 images/instSelect.png  
 images/last_step.png  
