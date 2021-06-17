@@ -1,4 +1,10 @@
 ![](display/displayPatternEdit.png )
+| | |
+|:--|:--|
+|ptr|Pattern being edited|
+|len|Length of the pattern|
+|scl|Scale of the pattern|
+|ins|Current selected instrument|
 
 ![](display/displayShuffle.png )  
 ![](display/displayKeyboardMode.png )  
