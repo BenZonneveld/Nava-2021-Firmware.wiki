@@ -1,4 +1,4 @@
-[[Selecting Mode]]  
+[[Mode Selection]]  
 [[Pattern Play]]  
 [[Step Mode]]  
 [[Tap Mode]]  
