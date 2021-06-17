@@ -1,3 +1,4 @@
+This works for pattern play and both edit modes.
 |   |   |   |   |
 |:-:|:-:|:-:|:--|
 |![SHIFT](images/shift.png) | + |![BANK](images/bank.png)| Copy current pattern to the edit buffer.|
