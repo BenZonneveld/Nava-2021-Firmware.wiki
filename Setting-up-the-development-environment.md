@@ -1,7 +1,7 @@
 ## Setup the development environment
 
 I use Arduino IDE 2.0 for development, here is how I set it up:
-* Open the project (`Nava_v1_028beta\Nava_v1_028beta.ino`)
+* Open the project (`Nava2021\Nava2021.ino`)
 * Open `Preferences` and paste the following link into `Additional boards manager URLs`: https://mcudude.github.io/MightyCore/package_MCUdude_MightyCore_index.json
 * Open the `Board Manager`, search for `MightyCore` and download the package
 * Select the `ATmega1284` board
