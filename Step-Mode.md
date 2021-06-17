@@ -10,7 +10,7 @@
 |:-:|:-:|:-:|:-:|
 | | | ![Step 1 to 16](images/step1to16.png) | When sequencer stopped, select pattern. |
 | | | ![Step 1 to 16](images/step1to16.png) | When sequencer is running, edit the current instrument. |
-|![Last Step](images/laststep.png) | + | ![Step 1 to 16](images/step1to16.png) | Change pattern length. |
+|![Last Step](images/last_step.png) | + | ![Step 1 to 16](images/step1to16.png) | Change pattern length. |
 
 ![](display/displayShuffle.png )  
 ![](display/displayKeyboardMode.png )  
