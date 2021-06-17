@@ -22,7 +22,7 @@
 |:-:|:--|
 | ![GUIDE](images/enter.png) |  The ENTER led is blinking to indicate the pattern is edited. To save the pattern press ENTER. |
 
-### Mute Mode
+## Mute Mode
 |   |   |
 |:-:|:--|
 |![MUTE](images/mute.png)| Mute mode is active when the LED is on. This works in any (sequencer) mode |
