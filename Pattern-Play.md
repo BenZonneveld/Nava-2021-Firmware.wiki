@@ -1,6 +1,5 @@
 ![Pattern Play](display/displayPatternPlay.png)
 
-|   |   |   |   |
 |:-:|:-:|:-:|:-:|
 | ![Step 1 to 16](images/step1to16.png) | | | Select pattern to be played ( 1 to 16 ) |
 
