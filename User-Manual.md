@@ -1,7 +1,8 @@
 [[Mode Selection]]  
 [[Pattern Play]]  
-* Todo
-* [[Mute Mode|Pattern Play#Mute Mode]]  
+* [[Edit|Pattern Play#Pattern edit]]
+* [[Mute Mode|Pattern Play#Mute Mode]]
+
 [[Step Mode]]  
 [[Tap Mode]]  
 [[EXT Instrument]]  
