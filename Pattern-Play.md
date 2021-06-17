@@ -10,12 +10,7 @@
 |![SHIFT](images/shift.png) | + |![>>](images/right.png)| Change pattern direction. ( forward -> backward -> ping-pong -> random )|
 
 ## Pattern edit
-|   |   |   |   |
-|:-:|:-:|:-:|:--|
-|![SHIFT](images/shift.png) | + |![BANK](images/bank.png)| Copy current pattern to the edit buffer.|
-|![SHIFT](images/shift.png) | + |![MUTE](images/mute.png)| Paste edit buffer to the current pattern.|
-|||![<<](images/left.png) | Shift entire pattern to the left.|
-|||![>>](images/right.png) | Shift entire pattern to the right.|
+See [[Pattern edit]]
 
 ### Saving Edits
 |   |   |
