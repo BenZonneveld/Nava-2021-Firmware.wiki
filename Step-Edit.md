@@ -21,7 +21,7 @@
 | ![Step 1 to 16](images/step1to16.png) | + | ![CLEAR](images/clear.png) |When sequencer stopped, Clear entire pattern, set default scale 1/16 and lenght to 16 steps. |
 ||| ![CLEAR](images/clear.png) |When sequencer running , Clear current instrument. Works in Tap mode too. |
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![STEP 1 to 16](images/step1to16.png) |Select current instrument. |
-| ![INSTRUMENT SELECT](images/instSelect.png)| + | ![ENTER](images/enter.png) |Select total accent. |
+| ![INSTRUMENT SELECT](images/instSelect.png)| + | ![ENTER](images/enter.png) |Select [[Total Accent]]. |
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![STOP / CONT](images/stop_cont.png) |Select Trig-1 out.|
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![GUIDE](images/guide.png) |Select [[EXT Instrument]].|
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![LEFT](images/left.png) |Shift current instrument to the left.|
