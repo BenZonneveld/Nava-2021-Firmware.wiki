@@ -1,1 +1,1 @@
-[[Home]] [[User Manual]]
+[[Home]]    [[User Manual]]
