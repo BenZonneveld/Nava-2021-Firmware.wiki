@@ -26,12 +26,13 @@ The available images are:
 |images/trackplay.png| ![](images/trackplay.png )|  
 
 And for the display:
-
-display/displayConfigPage1.png  
-display/displayKeyboardMode.png  
-display/displayPatternEdit.png  
-display/displayPatternPlay.png  
-display/displayShuffle.png  
-display/displayTrackEdit.png  
-display/displayTrackPlay.png  
+| | |
+|:--|:-:|
+|display/displayConfigPage1.png| ![](display/displayConfigPage1.png )|
+|display/displayKeyboardMode.png| ![](display/displayKeyboardMode.png )|
+|display/displayPatternEdit.png| ![](display/displayPatternEdit.png )|
+|display/displayPatternPlay.png| ![](display/displayPatternPlay.png )|
+|display/displayShuffle.png| ![](display/displayShuffle.png )|
+|display/displayTrackEdit.png| ![](display/displayTrackEdit.png )|
+|display/displayTrackPlay.png| ![](display/displayTrackPlay.png )|
 
