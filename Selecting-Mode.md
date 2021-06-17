@@ -1,2 +1,2 @@
-![SHIFT](images/Shift.png) + ![PTRN PLAY](images/PTRN_PLAY.png)   Pattern Play Mode
+![SHIFT](images/shift.png) + ![PTRN PLAY](images/patternplay.png)   Pattern Play Mode
 todo
