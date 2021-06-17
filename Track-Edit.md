@@ -9,7 +9,13 @@
 
 |   |   |   |   |
 |:--|:-:|:--|:--|
-| ![NUM](images/num.png)| + | ![Step 1 to 16](images/step1to16.png) |  Select track to edit  |
+| ![NUM](images/num.png)| + | ![STEP 1 to 16](images/step1to16.png) |  Select track to edit  |
 ||| ![PUSH](images/push.png) | Increase LCD edited zone. A capital letter on the beginning of the name shows the selected parameter |
-| ![SHIFT](images/shift.png) | + | ![<<](images/left.png) | Pattern [[Tap Mode]] |
-| | | ![TRACK PLAY](images/trackplay.png) | [[Track Play]] mode |
+||| ![ROTATE](images/rotate.png) | Change selected parameter value +/- 1 |
+|![INST SELECT](images/instrumentSelect.png)| + | ![ROTATE](images/rotate.png) | Change selected parameter value +/- 10. Change pattern bank. |
+||| ![FWD](images/fwd.png) | Increase track position |
+||| ![BACK](images/back.png) | Decrease track position |
+| ![SHIFT](images/shift.png)| + | ![BACK](images/back.png) |  Go to last measure. |
+| ![SHIFT](images/shift.png)| + | ![NUM](images/num.png) |  Insert current pattern at the current track position. |
+| ![SHIFT](images/shift.png)| + | ![FWD](images/fwd.png) |  Delete current track position. |
+||| ![STEP 1 to 16](images/step1to16.png) | Select pattern.|
