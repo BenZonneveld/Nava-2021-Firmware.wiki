@@ -23,7 +23,7 @@
 |   |   |
 |:--|:--|
 | ![ENTER](images/enter.png)|Store current pattern to current track position and increase track position. |
-### Saving
+## Saving
 |   |   |
 |:--|:--|
 | ![ENTER](images/enter.png)|Hold enter 2 seconds to save track. |
