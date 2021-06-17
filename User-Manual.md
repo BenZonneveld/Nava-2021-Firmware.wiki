@@ -4,7 +4,7 @@
 [[Tap Mode]]  
 [[EXT Instrument]]  
 [[Track Play]]  
-[[Track Write]]  
+[[Track Edit]]  
 [[Config Mode]]  
 [[MIDI]]  
   
