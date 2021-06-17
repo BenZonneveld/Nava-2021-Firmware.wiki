@@ -23,6 +23,8 @@
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![STEP 1 to 16](images/step1to16.png) |Select current instrument. |
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![ENTER](images/enter.png) |Select total accent. |
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![STOP / CONT ](images/stop_cont.png) |Select Trig-1 out.|
+| ![INSTRUMENT SELECT](images/instSelect.png)| + | ![LEFT](images/left.png) |Shift current instrument to the left.|
+| ![INSTRUMENT SELECT](images/instSelect.png)| + | ![RIGHT](images/right.png) |Shift current instrument to the right.|
 
 ![](display/displayKeyboardMode.png )  
 
