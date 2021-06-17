@@ -19,3 +19,8 @@
 | ![SHIFT](images/shift.png)| + | ![NUM](images/num.png) |  Insert current pattern at the current track position. |
 | ![SHIFT](images/shift.png)| + | ![FWD](images/fwd.png) |  Delete current track position. |
 ||| ![STEP 1 to 16](images/step1to16.png) | Select pattern.|
+
+|   |   |
+|:--|:--|
+| ![ENTER](images/enter.png)|Store current pattern to current track position and increase track position. |
+| ![ENTER](images/enter.png)|Hold enter 2 seconds to save track. |
