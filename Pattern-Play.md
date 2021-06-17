@@ -10,7 +10,7 @@
 |![SHIFT](images/shift.png) | + |![>>](images/right.png)| Change pattern direction. ( forward -> backward -> ping-pong -> random )|
 
 ## Pattern edit
-See [[Pattern edit]]
+See [[Editing Patterns]]
 
 ### Saving Edits
 |   |   |
