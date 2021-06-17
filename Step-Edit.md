@@ -27,8 +27,6 @@
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![LEFT](images/left.png) |Shift current instrument to the left.|
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![RIGHT](images/right.png) |Shift current instrument to the right.|
 
-![](display/displayKeyboardMode.png )  
-
 ## Saving
 |   |   |
 |:--|:--|
