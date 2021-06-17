@@ -6,6 +6,7 @@
 |scl|Scale of the pattern|
 |ins|Current instrument|
 
+## Basic step editing
 |   |   |   |   |
 |:--|:-:|:--|:--|
 | | | ![Step 1 to 16](images/step1to16.png) | When sequencer stopped, select pattern. |
