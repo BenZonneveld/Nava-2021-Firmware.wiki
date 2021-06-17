@@ -12,7 +12,7 @@
 | ![NUM](images/num.png)| + | ![STEP 1 to 16](images/step1to16.png) |  Select track to edit  |
 ||| ![PUSH](images/push.png) | Increase LCD edited zone. A capital letter on the beginning of the name shows the selected parameter |
 ||| ![ROTATE](images/rotate.png) | Change selected parameter value +/- 1 |
-|![INST SELECT](images/instrumentSelect.png)| + | ![ROTATE](images/rotate.png) | Change selected parameter value +/- 10. Change pattern bank. |
+|![INST SELECT](images/instSelect.png) | + | ![ROTATE](images/rotate.png) | Change selected parameter value +/- 10. Change pattern bank. |
 ||| ![FWD](images/fwd.png) | Increase track position |
 ||| ![BACK](images/back.png) | Decrease track position |
 | ![SHIFT](images/shift.png)| + | ![BACK](images/back.png) |  Go to last measure. |
