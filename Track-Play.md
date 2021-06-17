@@ -1,2 +1,2 @@
-![](display/displayTrackEdit.png )
+![](display/displayTrackPlay.png )
 
