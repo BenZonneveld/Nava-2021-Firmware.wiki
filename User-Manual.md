@@ -1,5 +1,6 @@
 [[Mode Selection]]  
 [[Pattern Play]]  
+[Mute Mode](Pattern Play#Mute Mode)
 [[Step Mode]]  
 [[Tap Mode]]  
 [[EXT Instrument]]  
