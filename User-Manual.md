@@ -3,7 +3,7 @@
 * [[Edit|Pattern Play#Pattern edit]]
 * [[Mute Mode|Pattern Play#Mute Mode]]
 
-Editing Patterns
+[[Editing Patterns]]
 * [[Step edit|Step Edit]]  
 * [[Tap edit|Tap Edit]]
 * [[Using flam|Flam]]
