@@ -7,6 +7,12 @@
 | ![Step 1 to 16](images/step1to16.png) | + | ![Step 1 to 16](images/step1to16.png) | Create group pattern |
 | | |![Rotate](images/rotate.png)| Change tempo |
 
+|   |   |   |   |
+|:-:|:-:|:-:|:-:|
+|![SHIFT](images/shift.png) | + |![BANK](images/bank.png)| Copy current pattern to the edit buffer.|
+|![SHIFT](images/shift.png) | + |![MUTE](images/mute.png)| Paste edit buffer to the current pattern.|
+
+
 ### Mute Mode
 |   |   |
 |:-:|:-:|
