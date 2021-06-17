@@ -1,5 +1,6 @@
 ![Pattern Play](display/displayPatternPlay.png)
 
+## Normal use
 |   |   |   |   |
 |:-:|:-:|:-:|:--|
 | | |![Step 1 to 16](images/step1to16.png)| Select pattern to be played ( 1 to 16 ) |
@@ -8,6 +9,7 @@
 | | |![Rotate](images/rotate.png)| Change tempo |
 |![SHIFT](images/shift.png) | + |![>>](images/right.png)| Change pattern direction. ( forward -> backward -> ping-pong -> random )|
 
+## Pattern edit
 |   |   |   |   |
 |:-:|:-:|:-:|:--|
 |![SHIFT](images/shift.png) | + |![BANK](images/bank.png)| Copy current pattern to the edit buffer.|
