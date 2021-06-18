@@ -10,3 +10,7 @@
 |||![ROTATE](images/rotate.png)| Change selected parameter +/- 1 |
 |![INST SELECT](images/instSelect.png)| + |![ROTATE](images/rotate.png)| Change selected parameter +/- 10. Change by octave. |
 
+## Saving
+|   |   |
+|:--|:--|
+| ![GUIDE](images/enter.png) |  The ENTER led is blinking to indicate the pattern is edited. To save the pattern press ENTER. |
