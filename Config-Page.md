@@ -14,7 +14,7 @@
 | | |
 |:--|:--|
 |pCh|Pattern change mode.<br>SYN - patterns will switch at the end of the measure.<br>FRE - patterns will switch instantly.|
-|mte|Hi-Hat mute setting.<br>C/O -Closed/Open<br>HH  - |
+|mte|Hi-Hat mute setting.<br>C/O -Seperate CH/OH mute.<br>HH  - Combined mute.|
 |eXT|MIDI transmit channel for the EXT instrument.|
 |nc.|Unused.|
 
