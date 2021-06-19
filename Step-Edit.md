@@ -25,7 +25,7 @@
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![STOP / CONT](images/stop_cont.png) |Select Trig-1 out.|
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![GUIDE](images/guide.png) |Select [[EXT Instrument]].|
 
-## Other editing functions
+## Other edit functions
 |   |   |   |   |
 |:--|:-:|:--|:--|
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![LEFT](images/left.png) |Shift current instrument to the left.|
