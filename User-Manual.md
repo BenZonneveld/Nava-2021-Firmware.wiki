@@ -10,7 +10,7 @@
   
 [[How to use the external instrument in patterns|EXT Instrument]]  
 [[Track Play]]  
-[[Track Edit]]
+[[Track Edit]]  
 [[Expander Mode]]  
 [[Config Page]]  
 [[MIDI]]  
