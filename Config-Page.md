@@ -3,20 +3,20 @@
 
 | | |
 |:--|:--|
-|Syn| Synchronization setting.|
-|bpm|The tempo at which the Nava will start|
-|mTX|MIDI transmit channel for drumsounds|
-|mRX|MIDI receive channel|
+|Syn| Synchronization setting.<br>MST - The Nava is the clock master.<br>SLV - The Nava will follow MIDI clock.<br>EXP - Switch to Expander mode.|
+|bpm|The tempo at which the Nava will start.|
+|mTX|MIDI transmit channel for drumsounds.|
+|mRX|MIDI receive channel.|
 
 ### Config Page 2
 ![Config Page 2](display/displayConfigPage2.png)  
 
 | | |
 |:--|:--|
-|pCh|Pattern change mode|
-|mte|Hi-Hat mute setting|
-|eXT|MIDI transmit channel for the EXT instrument|
-|nc.|Not in use|
+|pCh|Pattern change mode.<br>SYN - patterns will switch at the end of the measure.<br>FRE - patterns will switch instantly.|
+|mte|Hi-Hat mute setting.<br>C/O -Closed/Open<br>HH  - |
+|eXT|MIDI transmit channel for the EXT instrument.|
+|nc.|Unused.|
 
 ## Save config changes
 |   |   |
