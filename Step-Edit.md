@@ -13,7 +13,7 @@
 | | | ![Step 1 to 16](images/step1to16.png) | When sequencer is running, edit the current instrument. |
 |![Last Step](images/last_step.png) | + | ![Step 1 to 16](images/step1to16.png) | Change pattern length. |
 | | | ![SCALE](images/scale.png) | Change pattern scale:  (1/16, 1/32, 1/8t, 1/16t)|  
-| ![SHUFFLE / FLAM](images/shuffle_flam.png) | + | ![Step 1 to 16](images/step1to16.png) | Change shuffle and [flam](Flam) values. Step button 1-7 to select the shuffle amount. Step button 9-16 to select the flam interval. |  
+| ![SHUFFLE / FLAM](images/shuffle_flam.png) | + | ![Step 1 to 16](images/step1to16.png) | Change shuffle and [flam](Flam) values.<br> Step button 1-7 to select the shuffle amount. Step button 9-16 to select the flam interval. |  
 
 ![](display/displayShuffle.png )  
 
