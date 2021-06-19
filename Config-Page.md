@@ -1,3 +1,8 @@
+
+|   |   |   |   |
+|:-:|:-:|:-:|:-:|
+| ![SHIFT](images/shift.png) | + | ![TRACK PLAY](images/tempo.png) | Cycle through the config pages. Exits config mode after the last page. |
+
 ### Config Page 1
 ![Config Page 1](display/displayConfigPage1.png)  
 
