@@ -3,7 +3,7 @@
 
 | | |
 |:--|:--|
-|Syn| Synchronization setting.<br>MST - The Nava is the clock master.<br>SLV - The Nava will follow MIDI clock.<br>EXP - Switch to Expander mode.|
+|Syn| Synchronization setting.<br>MST - The Nava is the clock master.<br>SLV - The Nava will follow MIDI clock.<br>EXP - Switch to [Expander](Expander Mode) mode.|
 |bpm|The tempo at which the Nava will start.|
 |mTX|MIDI transmit channel for drumsounds.|
 |mRX|MIDI receive channel.|
