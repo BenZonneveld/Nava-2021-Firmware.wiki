@@ -8,7 +8,7 @@
 * [[Tap edit|Tap Edit]]
 * [[Using flam|Flam]]
   
-[[How to use the external instruments in patterns|EXT Instrument]]  
+[[How to use the external instrument in patterns|EXT Instrument]]  
 [[Track Play]]  
 [[Track Edit]]  
 [[Config Page]]  
