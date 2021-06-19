@@ -1,9 +1,22 @@
+### Config Page 1
 ![Config Page 1](display/displayConfigPage1.png)  
 
-Todo: add changes made after v1.015 
+| | |
+|:--|:--|
+|Syn| Synchronization setting.|
+|bpm|The tempo at which the Nava will start|
+|mTX|MIDI transmit channel for drumsounds|
+|mRX|MIDI receive channel|
 
+### Config Page 2
 ![Config Page 2](display/displayConfigPage2.png)  
 
+| | |
+|:--|:--|
+|pCh|Pattern change mode|
+|mte|Hi-Hat mute setting|
+|eXT|MIDI transmit channel for the EXT instrument|
+|nc.|Not in use|
 
 ## Save config changes
 |   |   |
