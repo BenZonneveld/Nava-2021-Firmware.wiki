@@ -7,4 +7,7 @@
 | ![SHIFT](images/shift.png) | + | ![TRACK PLAY](images/trackplay.png) | [[Track Edit]] mode |
 | ![SHIFT](images/shift.png) | + | ![TRACK PLAY](images/tempo.png) | [[Config Page]] (the sequencer must be stopped) |
 
+See [[Expander Mode]] on how to use the Nava as a drum expander.  
+
+
 
