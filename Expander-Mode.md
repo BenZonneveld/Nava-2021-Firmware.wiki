@@ -1,5 +1,6 @@
 ![Expander](display/displayExpander.png)  
    - Set sync to "EXP" to enter expander mode on config page 1.  
+
 ![Config Page 1](display/displayConfigPage1Expander.png)  
 
    - Press "Guide" to show triggers
