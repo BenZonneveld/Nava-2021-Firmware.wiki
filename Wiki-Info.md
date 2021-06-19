@@ -35,4 +35,8 @@ And for the display:
 |display/displayShuffle.png| ![](display/displayShuffle.png )|
 |display/displayTrackEdit.png| ![](display/displayTrackEdit.png )|
 |display/displayTrackPlay.png| ![](display/displayTrackPlay.png )|
+|display/displayConfigPage1Expander.png| ![](ddisplay/displayConfigPage1Expander.png )|
+|display/displayConfigPage2.png| ![](display/display/displayConfigPage2.png )|
+|display/displayExpander.png| ![](display/display/displayExpander.png )|
+
 
