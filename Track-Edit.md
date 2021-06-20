@@ -18,6 +18,8 @@
 | ![SHIFT](images/shift.png)| + | ![BACK](images/back.png) |  Go to last measure. |
 | ![SHIFT](images/shift.png)| + | ![NUM](images/num.png) |  Insert current pattern at the current track position. |
 | ![SHIFT](images/shift.png)| + | ![FWD](images/fwd.png) |  Delete current track position. |
+| || ![CLEAR](images/clear.png) |  Reset current track position to 1. |
+| ![SHIFT](images/shift.png)| + | ![CLEAR](images/clear.png) |  Clear current track. |
 ||| ![STEP 1 to 16](images/step1to16.png) | Select pattern.|
 
 |   |   |
