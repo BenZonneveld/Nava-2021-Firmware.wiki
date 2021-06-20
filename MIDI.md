@@ -32,3 +32,9 @@ You can play Nava instruments via MIDI in any mode. Nava is standard GM format.
 |77| Select pattern  6|85| Select pattern 14|
 |78| Select pattern  7|86| Select pattern 15|
 |79| Select pattern  8|87| Select pattern 16|
+
+### Realtime Messages
+* MIDI Clock
+* Start
+* Stop
+* Continue
