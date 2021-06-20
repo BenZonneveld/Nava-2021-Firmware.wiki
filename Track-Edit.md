@@ -20,7 +20,7 @@
 | ![SHIFT](images/shift.png)| + | ![FWD](images/fwd.png) |  Delete current track position. |
 | || ![CLEAR](images/clear.png) |  Reset current track position to 1. |
 | ![SHIFT](images/shift.png)| + | ![CLEAR](images/clear.png) |  Clear current track. |
-||| ![LAST_STEP](images/last_step.png) | Insert end of track marker at the current position.<br>The sequencer will stop when finding this. |
+||| ![LAST_STEP](images/last_step.png) | Insert end of track marker at the current position.<br>The sequencer will stop when finding this marker. |
 ||| ![STEP 1 to 16](images/step1to16.png) | Select pattern.|
 
 |   |   |
