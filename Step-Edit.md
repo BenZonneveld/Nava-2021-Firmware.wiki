@@ -25,6 +25,11 @@
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![STOP / CONT](images/stop_cont.png) |Select Trig-1 out.|
 | ![INSTRUMENT SELECT](images/instSelect.png)| + | ![GUIDE](images/guide.png) |Select [[EXT Instrument]].|
 
+## Creating pattern groups
+|   |   |   |   |
+|:--|:-:|:--|:--|
+| ![Step 1 to 16](images/step1to16.png) | + | ![Step 1 to 16](images/step1to16.png) | Create group pattern.<br>To save the pattern group press enter while holding the step keys. |
+
 ## Other edit functions
 |   |   |   |   |
 |:--|:-:|:--|:--|
