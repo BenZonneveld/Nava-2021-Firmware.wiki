@@ -1,6 +1,8 @@
 [[Mode Selection]]  
 [[Playing patterns|Pattern Play]]  
-* [[Edit|Pattern Play#Pattern edit]]  
+
+[[Edit|Pattern Play#Pattern edit]] 
+ 
 [[Mute Mode|Mute Mode]]
 
 [[Editing Patterns]]
