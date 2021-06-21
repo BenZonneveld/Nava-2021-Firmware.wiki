@@ -9,7 +9,7 @@
 [[Track Edit]]  
 [[Expander Mode]]  
 
-[[Edit|Editing Patterns]]  
+[[Edit Patterns|Editing Patterns]]  
 [[Mute Mode|Mute Mode]]  
 [[How to use the external instrument in patterns|EXT Instrument]]  
 
