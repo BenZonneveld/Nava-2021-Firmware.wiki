@@ -2,7 +2,7 @@
 
 |   |   | 
 |:-:|:-:|
-|0xF0|Start of System Excluse|
+|0xF0|Start of System Exclusive|
 |0x7d|Manufacturer ID|
 |0x07|Device ID 1|
 |0x1a|Device ID 2|
