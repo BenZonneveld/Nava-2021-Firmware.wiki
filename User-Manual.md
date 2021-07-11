@@ -15,6 +15,7 @@
 
 [[Config Page]]  
 [[MIDI]]  
+[[MIDI System Exclusive Implementation]]    
   
 [[Init EEProm]]  
 [[Bootloader Mode]]  
