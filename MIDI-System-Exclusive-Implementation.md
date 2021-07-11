@@ -1,3 +1,3 @@
-# Header
+## Sysex Header
 
-## Command Types
+# Command Types
