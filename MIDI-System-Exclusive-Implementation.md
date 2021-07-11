@@ -9,7 +9,7 @@
 |cmd|See [Command Types](#Command-Types)|
 |param|Parameter for the command, 0 if not need|
 |data|Data block for the command when the command has data|
-|checksum|8 bytes of crc32 checksum|
+|checksum|8 bytes of crc32 checksum of all previous data|
 |0xF7|End of System Exclusive|  
   
 ## Command Types
