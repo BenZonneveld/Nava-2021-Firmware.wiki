@@ -17,14 +17,14 @@
 ### Data Request Commands
 |   |   |
 |:-:|:-:|
-|0x40|Bank. Param sets the bank.|
+|0x40|Bank. Param sets the bank.<br>The Nava will transmit the requested bank in 4 parts.|
 |0x41|Pattern. Param sets the pattern.|
 |0x42|Track. Param set the track.|
 |0z43|Config. Param not used.|
 |0x44|Levels. Param not used.|
-|0x45|Full Dump. Param not used.|
-|0x46|All Banks. Param not used.|
-|0x47|All Tracks. Param not used.|
+|0x45|Full Dump. Param not used.<br>The Nava will respond by first sending all individual banks followed by all individual tracks and ending with a config dump.|
+|0x46|All Banks. Param not used.<br>Request transmission of all bank data as bank dumps.|
+|0x47|All Tracks. Param not used.<br>Request transmission of all track data as track dumps.|
 |0x48|Ack. Transmitted by the Nava after receiving a data dump.|
 
 ### Data Dump Commands
