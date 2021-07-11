@@ -1,4 +1,4 @@
-## Sysex Header
+## Basic System Exclusive Syntax
 
 |   |   | 
 |:-:|:--|
