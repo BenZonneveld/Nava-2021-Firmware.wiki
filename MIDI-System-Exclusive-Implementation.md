@@ -13,3 +13,18 @@
 |0xF7|End of System Exclusive|  
   
 ## Command Types
+
+### Data Request Commands
+|   |   |
+|:-:|:-:|
+|0x40|Bank. Param sets the bank.|
+|0x41|Pattern. Param sets the pattern.|
+|0x42|Track. Param set the track.|
+|0z43|Config. Param not used.|
+|0x44|Levels. Param not used.|
+|0x45|Full Dump. Param not used.|
+|0x46|All Banks. Param not used.|
+|0x47|All Tracks. Param not used.|
+|0x48|Ack. Transmitted by the Nava after receiving a data dump.|
+
+
