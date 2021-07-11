@@ -27,4 +27,12 @@
 |0x47|All Tracks. Param not used.|
 |0x48|Ack. Transmitted by the Nava after receiving a data dump.|
 
+### Data Dump Commands
+|   |   |
+|:-:|:-:|
+|0x00|Bank dump. Param is set to the Bank number and bank part.|
+|0x01|Pattern dump. Param is set to the pattern number.|
+|0x02|Track dump. Param is set to the track number.|
+|0x03|Config dump. Param is 0|
+|0x04|Levels dump. Param is 0|
 
