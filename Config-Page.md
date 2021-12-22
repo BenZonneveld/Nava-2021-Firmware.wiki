@@ -23,6 +23,12 @@
 |eXT|MIDI transmit channel for the EXT instrument.|
 |mod|Choose startup mode.<br>TrPl - Track play.<br>TrWr - Track write.<br>Ptrn - Pattern play.<br>Step - Step edit.<br>Tap  - Tap edit.|
 
+### Config Page 3
+![Config Page 3](display/displayConfigPage3.png)  
+
+| | |
+|:--|:--|
+
 ## Save config changes
 |   |   |
 |:-:|:-:|
